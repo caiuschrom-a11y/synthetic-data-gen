@@ -1,0 +1,13 @@
+task: classify a customer-support email intent
+labels: [order_status, refund_request, cancel_subscription, technical_issue, billing_question, feedback, spam, other]
+count: 1000
+batch_size: 30
+diversity_seeds:
+  - formal corporate buyer with detailed context
+  - frustrated customer using all caps and short sentences
+  - elderly customer who is polite but confused about technology
+  - tech-savvy power user using shorthand
+  - non-native English speaker (Spanish background)
+  - non-native English speaker (Mandarin background)
+  - first-time buyer of the product
+  - long-time loyal customer
